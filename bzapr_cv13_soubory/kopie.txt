@@ -1,0 +1,4 @@
+prvni radek.
+druhy radek.
+125 45
+posledni radek.
